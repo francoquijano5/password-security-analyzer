@@ -35,9 +35,9 @@ def check_password_strength(password):
         score -= 2
         feedback.append("🚨 Contiene un patrón muy común y fácil de adivinar.")
 
-    return score, feedback
+    return max(score, 0), feedback
 
-if _name_ == "_main_":
+if __name__ == "__main__":
     print("--- Analizador de Seguridad de Contraseñas ---")
     pwd = input("Introduce una contraseña para analizar: ")
     
